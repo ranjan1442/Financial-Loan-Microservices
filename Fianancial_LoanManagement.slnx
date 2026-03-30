@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/IdentityService/">
+    <Project Path="AuthService.Application/AuthService.Application.csproj" Id="ab06282b-8fe4-45ed-970b-d8d42c69eb90" />
+    <Project Path="AuthService.Domain/AuthService.Domain.csproj" />
+    <Project Path="AuthService.Infrastructure/AuthService.Infrastructure.csproj" />
+    <Project Path="AuthService/AuthService.Api.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+</Solution>
